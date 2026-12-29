@@ -31,5 +31,7 @@ FNaF World Archipelago has used no AI in it's development on the mod or the apwo
 
 ## Links:
 [Discord Channel](https://discord.com/channels/731205301247803413/1519051628169134340)
+
 [PopTracker](https://drive.google.com/file/d/1r864XblcMptcgUWNombDOCzxJmc8brqm/view) <- (currently outdated)
+
 [Wiki](https://archipelago.miraheze.org/wiki/FNaFW)
