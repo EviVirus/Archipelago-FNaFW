@@ -11,16 +11,14 @@ This is a Fork of the Archipelago Repository. It adds support for FNaF: World to
 
 ## Setup Guide:
 1. Obtain FNaF World.
--# (Through [Gamejolt](https://gamejolt.com/games/fnaf-world/124921), or if you own it on Steam from back in the day)
+(Through [Gamejolt](https://gamejolt.com/games/fnaf-world/124921), or if you own it on Steam from back in the day)
 2. Place the newest release of the apworld from the pinned github release into your `./Archipelago/custom_worlds`.
 3. Start the Archipelago Launcher.
 4. Open the `FNaF World Client`.
 5. Drag or copy your FNaF World executable (`fnaf-world.exe`) into `./Archipelago/FNaFW Game`.
-6. Run the `/patch` command inside of the client.
--# You can skip step 5. and 6. if you have FNaFW on Steam, run the `/auto-patch` instead of the `/patch`, for people using Linux or if it doesn't find your FNaFW steam directory automatically on windows,  you have to use the `/savepath` command, if you are having problems, try [this](https://discord.com/channels/731205301247803413/1519051628169134340/1523200485501309139)
+6. Run the `/patch` command inside of the client. (You can skip step 5. and 6. if you have FNaFW on Steam, run the `/auto-patch` instead of the `/patch`, for people using Linux or if it doesn't find your FNaFW steam directory automatically on windows,  you have to use the `/savepath` command, if you are having problems, try [this](https://discord.com/channels/731205301247803413/1519051628169134340/1523200485501309139))
 7. Connect the client with the server.
-8. Open the new executable named `FNaFW Modded.exe` from the `./Archipelago/FNaFW Game` folder.
--# It is best if you connect on the title screen
+8. Open the new executable named `FNaFW Modded.exe` from the `./Archipelago/FNaFW Game` folder. (It is best if you connect on the title screen)
 9. Start a new game of FNaF World.
 
 ## AI Disclosure:
